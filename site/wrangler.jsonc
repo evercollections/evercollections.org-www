@@ -1,0 +1,18 @@
+{
+  // Deploys the prebuilt static site in dist/. Having this file stops
+  // `wrangler deploy` from auto-configuring the project with an adapter.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "evercollections-www",
+  "compatibility_date": "2026-11-01",
+  // Served on Workers Custom Domains: Cloudflare creates the DNS records and
+  // the certificates for them.
+  "routes": [
+    { "pattern": "evercollections.org", "custom_domain": true },
+    { "pattern": "www.evercollections.org", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
