@@ -1,0 +1,90 @@
+---
+import Base from "../layouts/Base.astro";
+import { appOpen, appURL, catalogURL, coinFrameURL, moonlightMintURL } from "../site";
+---
+<Base title="Home" description="Add the pieces you own to the catalog, with your own photographs, and watch your sets fill. Free, starting with Daniel Carr's Moonlight Mint.">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">The community side of the catalog</p>
+        <h1>Your collection, <em>with the catalog</em></h1>
+        <p class="lede">
+          Find a piece you own in the catalog, add your photographs, and watch your sets fill. Starting with Daniel
+          Carr's Moonlight Mint, including the clubs and collectors he strikes for.
+        </p>
+        <div class="hero-actions">
+          {appOpen
+            ? <a class="btn btn-primary" href={appURL}>Start your collection</a>
+            : <span class="btn btn-primary" aria-disabled="true">Opening soon</span>}
+          <a class="btn btn-ghost" href={moonlightMintURL}>Browse the Moonlight Mint catalog</a>
+        </div>
+        <p class="hero-note">Free photo uploads and collection tracking, with no limit on the number of photographs of your own pieces.</p>
+      </div>
+      <div class="hero-card">
+        <h2>The catalog is the reference</h2>
+        <ul>
+          <li>Every piece with its numbers, kind, metal, finish and mintage</li>
+          <li>Sets to collect: series, die pairs, clubs and events</li>
+          <li>The maker's photographs first, then collectors' pieces</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">How it works</p>
+    <h2>One record for each piece you own</h2>
+    <p class="section-lede">
+      A piece is entered once. Its photographs, catalog number and details serve your collection, your sets and,
+      later, a listing if you decide to sell.
+    </p>
+    <ol class="steps">
+      <li><h3>Find it</h3><p>Look the piece up in the catalog, or upload photographs first and match them after.</p></li>
+      <li><h3>Photograph it</h3><p>Obverse, reverse and edge, or photographs you already have.</p></li>
+      <li><h3>Collect it</h3><p>Grade, cert and notes if you like. Private unless you choose to show it.</p></li>
+      <li><h3>Share it</h3><p>Show a piece or your whole collection, credited to you.</p></li>
+      <li class="later"><h3>Sell it</h3><p>Later: list a piece you own without entering it again.</p></li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Registry sets</p>
+    <h2>See your sets fill</h2>
+    <p class="section-lede">
+      The catalog already groups Moonlight Mint's pieces into hundreds of sets, from each series and club medal to every
+      die pair of the over-strikes. Add a piece and it counts in every set that lists it, with the gaps that remain.
+    </p>
+  </section>
+
+  <section class="section free">
+    <p class="eyebrow">Free</p>
+    <h2>Contributing is free</h2>
+    <ul>
+      <li>Browsing the catalog</li>
+      <li>Photographs of your own pieces</li>
+      <li>Your collection, public or private</li>
+      <li>Registry sets and their progress</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Where to start</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Moonlight Mint catalog</h3>
+        <p>Daniel Carr's pieces as he lists them, with their numbers, mintages and issue prices.</p>
+        <a href={moonlightMintURL}>moonlightmint.evercollections.org</a>
+      </div>
+      <div class="card">
+        <h3>EverCollections catalog</h3>
+        <p>So-called dollars, Elder medals and Moonlight Mint, linked across their catalogs and gathered into sets.</p>
+        <a href={catalogURL}>catalog.evercollections.org</a>
+      </div>
+      <div class="card">
+        <h3>Photos by CoinFrame</h3>
+        <p>The photo tools in your collection: crop, compose obverse and reverse, and post or export.</p>
+        <a href={coinFrameURL}>coinframe.app</a>
+      </div>
+    </div>
+  </section>
+</Base>
